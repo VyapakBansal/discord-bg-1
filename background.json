@@ -1,0 +1,67 @@
+{
+  "name": "Violet Void",
+  "description": "Dark cosmic theme: blue-black void, violet accents, mint links, starfield chat background.",
+  "authors": [
+    {
+      "name": "Kiyaan"
+    }
+  ],
+  "spec": 2,
+  "semanticColors": {
+    "HEADER_PRIMARY": ["#f3edf8"],
+    "HEADER_SECONDARY": ["#b9aed0"],
+    "TEXT_NORMAL": ["#ece5f4"],
+    "TEXT_MUTED": ["#8f86ae"],
+    "TEXT_LINK": ["#8be1d0"],
+    "TEXT_DANGER": ["#ff7a93"],
+    "INTERACTIVE_NORMAL": ["#b9aed0"],
+    "INTERACTIVE_HOVER": ["#e3dcf0"],
+    "INTERACTIVE_ACTIVE": ["#f8f3ff"],
+    "INTERACTIVE_MUTED": ["#55517c"],
+    "BACKGROUND_PRIMARY": ["#0b1120"],
+    "BACKGROUND_SECONDARY": ["#0a101d"],
+    "BACKGROUND_SECONDARY_ALT": ["#080d18"],
+    "BACKGROUND_TERTIARY": ["#060a13"],
+    "BACKGROUND_ACCENT": ["#2a2850"],
+    "BACKGROUND_FLOATING": ["#070b15"],
+    "BACKGROUND_MOBILE_PRIMARY": ["#0b1120"],
+    "BACKGROUND_MOBILE_SECONDARY": ["#0a101d"],
+    "BACKGROUND_NESTED_FLOATING": ["#0e1526"],
+    "BACKGROUND_MESSAGE_HOVER": ["#a486c41a"],
+    "BACKGROUND_MODIFIER_HOVER": ["#a486c41f"],
+    "BACKGROUND_MODIFIER_ACTIVE": ["#a486c433"],
+    "BACKGROUND_MODIFIER_SELECTED": ["#a486c43d"],
+    "BACKGROUND_MODIFIER_ACCENT": ["#a486c429"],
+    "CHANNELTEXTAREA_BACKGROUND": ["#131b30"],
+    "CHANNEL_TEXT_AREA_PLACEHOLDER": ["#7f76a0"],
+    "CHANNELS_DEFAULT": ["#9a90b8"],
+    "CHANNEL_ICON": ["#b9aed0"],
+    "KEYBOARD": ["#0b1120"],
+    "CHAT_BACKGROUND": ["#0b1120"],
+    "SPOILER_HIDDEN_BACKGROUND": ["#2a2850"],
+    "SPOILER_REVEALED_BACKGROUND": ["#3a3764"]
+  },
+  "rawColors": {
+    "PRIMARY_100": "#f3edf8",
+    "PRIMARY_200": "#d6cde6",
+    "PRIMARY_300": "#b9aed0",
+    "PRIMARY_360": "#9a90b8",
+    "PRIMARY_400": "#7f76a0",
+    "PRIMARY_500": "#2a2850",
+    "PRIMARY_600": "#0b1120",
+    "PRIMARY_630": "#0a101d",
+    "PRIMARY_660": "#080d18",
+    "PRIMARY_700": "#060a13",
+    "PRIMARY_800": "#04070f",
+    "BRAND_260": "#cdbdff",
+    "BRAND_360": "#b49cf5",
+    "BRAND_500": "#7c5ce6",
+    "BRAND_560": "#6a4cd0",
+    "RED_400": "#f2667f"
+  },
+  "background": {
+    "url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/background.jpg",
+    "blur": 0,
+    "alpha": 0.5
+  }
+}
