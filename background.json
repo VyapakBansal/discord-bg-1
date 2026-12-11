@@ -60,7 +60,7 @@
     "RED_400": "#f2667f"
   },
   "background": {
-    "url": "https://raw.githubusercontent.com/VyapakBansal/discord-bg-1/main/background.jpg",
+    "url": "https://raw.githubusercontent.com/VyapakBansal/discord-bg-1/main/background.json",
     "blur": 0,
     "alpha": 0.5
   }
